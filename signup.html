@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大赛报名 - 广西大学生AI+软件创新大赛</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body data-page="signup">
+    <!-- 导航栏 -->
+    <div id="header-placeholder"></div>
+
+    <!-- 面包屑导航 -->
+    <div class="breadcrumb">
+        <div class="container">
+            <div class="breadcrumb-wrapper">
+                <a href="index.html">首页</a>
+                <span class="separator">></span>
+                <span class="current">大赛报名</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主内容 -->
+    <div class="main-content">
+        <div class="container">
+            <div class="signup-container">
+                <h1>第一届广西大学生AI+软件创新大赛报名</h1>
+                
+                <form id="signupForm" class="signup-form">
+                    <!-- 基本信息 -->
+                    <div class="form-section">
+                        <h2>基本信息</h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>姓名 <span class="required">*</span></label>
+                                <input type="text" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>性别 <span class="required">*</span></label>
+                                <select name="gender" required>
+                                    <option value="">请选择</option>
+                                    <option value="male">男</option>
+                                    <option value="female">女</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>学号 <span class="required">*</span></label>
+                                <input type="text" name="studentId" required>
+                            </div>
+                            <div class="form-group">
+                                <label>身份证号 <span class="required">*</span></label>
+                                <input type="text" name="idCard" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>手机号 <span class="required">*</span></label>
+                                <input type="tel" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label>电子邮箱 <span class="required">*</span></label>
+                                <input type="email" name="email" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 学校信息 -->
+                    <div class="form-section">
+                        <h2>学校信息</h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>学校名称 <span class="required">*</span></label>
+                                <input type="text" name="school" required>
+                            </div>
+                            <div class="form-group">
+                                <label>学院 <span class="required">*</span></label>
+                                <input type="text" name="college" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>专业 <span class="required">*</span></label>
+                                <input type="text" name="major" required>
+                            </div>
+                            <div class="form-group">
+                                <label>年级 <span class="required">*</span></label>
+                                <select name="grade" required>
+                                    <option value="">请选择</option>
+                                    <option value="freshman">大一</option>
+                                    <option value="sophomore">大二</option>
+                                    <option value="junior">大三</option>
+                                    <option value="senior">大四</option>
+                                    <option value="graduate">研究生</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 参赛信息 -->
+                    <div class="form-section">
+                        <h2>参赛信息</h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label>参赛类别 <span class="required">*</span></label>
+                                <select name="category" required>
+                                    <option value="">请选择</option>
+                                    <option value="ai-innovation">AI算法创新</option>
+                                    <option value="software-dev">软件应用开发</option>
+                                    <option value="ai-software">AI+软件综合应用</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label>作品名称 <span class="required">*</span></label>
+                                <input type="text" name="projectName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group full-width">
+                                <label>作品简介 <span class="required">*</span></label>
+                                <textarea name="projectDesc" rows="5" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>指导教师</label>
+                                <input type="text" name="advisor">
+                            </div>
+                            <div class="form-group">
+                                <label>教师联系方式</label>
+                                <input type="text" name="advisorPhone">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 提交按钮 -->
+                    <div class="form-actions">
+                        <button type="button" class="btn-cancel" onclick="history.back()">取消</button>
+                        <button type="submit" class="btn-submit">提交报名</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <div id="footer-placeholder"></div>
+
+    <!-- 右侧工具条 -->
+    <div id="toolbar-placeholder"></div>
+
+    <script src="layout.js"></script>
+    <script src="signup.js"></script>
+</body>
+</html>

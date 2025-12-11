@@ -1,0 +1,260 @@
+/* 新闻动态页面样式 */
+
+/* 新闻列表 */
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* 新闻卡片 */
+.news-card {
+    display: flex;
+    gap: 25px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+    border: 1px solid #e5e7eb;
+}
+
+.news-card:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+/* 日期盒子 */
+.news-date-box {
+    flex-shrink: 0;
+    width: 100px;
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.date-day {
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.date-month {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.date-year {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+/* 新闻内容 */
+.news-content {
+    flex: 1;
+    padding: 25px 25px 25px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.news-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.tag-notice {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.tag-important {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.tag-news {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.tag-award {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.news-time {
+    color: #999;
+    font-size: 13px;
+}
+
+.news-title {
+    margin-bottom: 12px;
+}
+
+.news-title a {
+    font-size: 20px;
+    color: #333;
+    text-decoration: none;
+    line-height: 1.5;
+    font-weight: 600;
+    transition: color 0.3s;
+    display: block;
+}
+
+.news-title a:hover {
+    color: #2563eb;
+}
+
+.news-summary {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.news-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.news-stats {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+    color: #999;
+}
+
+.news-stats span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.news-stats i {
+    font-style: normal;
+}
+
+.read-more-btn {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.read-more-btn:hover {
+    color: #1e40af;
+    transform: translateX(3px);
+}
+
+/* 分页 */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.page-btn {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 15px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    color: #666;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.page-btn:hover:not(:disabled):not(.active) {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.page-btn.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.page-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.page-dots {
+    color: #999;
+    padding: 0 5px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .news-card {
+        flex-direction: column;
+    }
+    
+    .news-date-box {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 15px 20px;
+        gap: 10px;
+    }
+    
+    .date-day {
+        font-size: 28px;
+        margin-bottom: 0;
+    }
+    
+    .date-month,
+    .date-year {
+        font-size: 14px;
+    }
+    
+    .news-content {
+        padding: 20px;
+    }
+    
+    .news-title a {
+        font-size: 18px;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+    }
+    
+    .page-btn {
+        min-width: 35px;
+        height: 35px;
+        padding: 0 10px;
+        font-size: 13px;
+    }
+}
